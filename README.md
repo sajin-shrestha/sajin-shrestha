@@ -4,8 +4,6 @@
 
 [![trophy](https://github-trophies.vercel.app/?username=sajin-shrestha&theme=onedark&row=1)](https://github.com/sajin-shrestha/github-trophies)
 
-- 🔭 I’m currently working as a software developer in [**Data Construct Pvt Ltd**](https://www.linkedin.com/company/data-construct-pvt-ltd/posts/?feedView=all)
-
 
 - 💬 Ask me about **React, Typescript, Node/Express**
 
