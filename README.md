@@ -7,7 +7,7 @@
 
 - 💬 Ask me about **React, Typescript, Node/Express**
 
-- 📫 How to reach me **contact.sajinshrestha@gmail.com**
+- 📫 How to reach me **shresthasajin59@gmail.com**
 
 - ⚡ Fun fact **Nothing is as permanent as a temporary solution that works**
 
